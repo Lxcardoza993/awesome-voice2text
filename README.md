@@ -139,6 +139,7 @@ Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source.
 | [seamless](https://github.com/woheller69/seamless) | 84 | MIT | Java, Kotlin, Android | 2 | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
 | [whisper-dictation](https://github.com/ashwin-pc/whisper-dictation) | 25 | MIT | Python | 2 | ✅ | ⚠️ | ⚠️ | ⚠️ |
 | [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) | 9 | GPL-3.0 | Python | 2 | ✅ | ⚠️ | ⚠️ | ◐ |
+| [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) | 2 | MIT | Python, PySide6, PyTorch | 4 | ✅ | ✅ | ⚠️ | ✅ |
 
 ## Categorized List
 
