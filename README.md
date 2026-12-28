@@ -166,6 +166,7 @@ Whisper-based desktop dictation apps for Linux, Windows, or cross-platform, with
 - [whisper_dictation](https://github.com/themanyone/whisper_dictation) — Local AI desktop agent combining voice dictation, LLM chat, image generation, and voice-driven automation.
 - [OmniDictate](https://github.com/gurjar1/OmniDictate) — Windows desktop speech-to-text using faster-whisper with keyboard simulation, VAD, PTT, and punctuation.
 - [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) — Whisper voice dictation for KDE Wayland with background daemon, systemd service, and clipboard paste.
+- [Voltip with TinyASR](https://github.com/sma-abyar/voltip) - Cross-platform offline desktop dictation (independent Voltip fork) with the TinyASR engine on CPU: hold a shortcut, speak, and text is inserted at the cursor after a pause. Persian/English model included; more languages by import.
 
 ### Native macOS Dictation
 
