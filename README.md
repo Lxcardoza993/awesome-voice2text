@@ -42,7 +42,7 @@
 
 ## Why this list
 
-Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source. This list collects open-source alternatives that meet three criteria: the code is fully public, the tool can be extended, and it stays light enough to run on a personal machine. It currently covers **75 projects across 9 categories**, all verified to be fully open source.
+Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source. This list collects open-source alternatives that meet three criteria: the code is fully public, the tool can be extended, and it stays light enough to run on a personal machine. It currently covers **76 projects across 9 categories**, all verified to be fully open source.
 
 ## Inclusion criteria
 
@@ -93,6 +93,7 @@ Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source.
 | [Elograf](https://github.com/papoteur-mga/elograf) | 82 | GPL-3.0 | Python 3.7+, PyQt6, Vosk, ujson | 4 | ✅ | ✅ | ✅ | ⚠️ |
 | [QuickDictate](https://github.com/kristian-dott-42/QuickDictate) | 1 | MIT | Swift | 4 | ✅ | ✅ | ✅ | ⚠️ |
 | [Voicisst](https://github.com/lucyfromnaarm/voicisst) | 0 | MIT | Python | 4 | ✅ | ✅ | ⚠️ | ◐ |
+| [Voltip with TinyASR](https://github.com/sma-abyar/voltip) | 0 | AGPL-3.0-or-later | Rust, Tauri, React, TypeScript | 4 | ✅ | ✅ | ⚠️ | ◐ |
 | [dsnote (Speech Note)](https://github.com/mkiol/dsnote) | 1,525 | MPL-2.0 | C++17, Qt5/QML, CMake, Python | 3.5 | ✅ | ⚠️ | ⚠️ | ✅ |
 | [VoiceFlow](https://github.com/infiniV/VoiceFlow) | 393 | MIT | Python, React, Vite, faster-whisper | 3.5 | ✅ | ⚠️ | ✅ | ◐ |
 | [voice-input-method](https://github.com/pofice/voice-input-method) | 38 | GPL-3.0-or-later | Python 3.10+ | 3.5 | ✅ | ✅ | ✅ | ✅ |
@@ -166,6 +167,7 @@ Whisper-based desktop dictation apps for Linux, Windows, or cross-platform, with
 - [whisper_dictation](https://github.com/themanyone/whisper_dictation) — Local AI desktop agent combining voice dictation, LLM chat, image generation, and voice-driven automation.
 - [OmniDictate](https://github.com/gurjar1/OmniDictate) — Windows desktop speech-to-text using faster-whisper with keyboard simulation, VAD, PTT, and punctuation.
 - [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) — Whisper voice dictation for KDE Wayland with background daemon, systemd service, and clipboard paste.
+- [Voltip with TinyASR](https://github.com/sma-abyar/voltip) — Run TinyASR on the CPU, preview speech as you dictate and insert text at the cursor after a pause.
 
 ### Native macOS Dictation
 

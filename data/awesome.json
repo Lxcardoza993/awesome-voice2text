@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-07-01T05:15:27+00:00",
-  "total_verified": 75,
+  "total_verified": 76,
   "benchmarks": [
     {
       "is_open_source": false,
@@ -2703,6 +2703,37 @@
       "extensibility_evidence": "Modular Xcode targets (DictusApp / DictusKeyboard / DictusCore), App Group shared framework, configurable Whisper model sizes (tiny/base/small), multiple keyboard layouts and languages, open to contributions via GitHub issues/PRs. iOS keyboard extension sandbox limits true third-party plugin architecture.",
       "fully_open_evidence": "MIT license (OSI approved), full source code published on GitHub, no paid core feature gate or cloud service required. Roadmap and docs are in-repo.",
       "corrections": "1) QWERTZ layout is NOT implemented yet — KeyboardLayoutData/LayoutType only defines azerty/qwerty; German QWERTZ is deferred to open issue #151. 2) Language support is FR/EN/ES/DE, not just FR/EN/DE; Spanish is present in SupportedLanguage.swift. 3) Storage claim of ~100–500 MB is understated — current catalog includes Parakeet v3 (~800 MB) and Whisper Turbo _954MB (~954 MB); only Tiny/Base/Small fit the quoted range. 4) Repository is very young (created 2026-03-04, last pushed 2026-06-19, 12 stars, 3 forks, 40 open issues); core functionality exists but is still early-stage."
+    },
+    {
+      "name": "Voltip with TinyASR",
+      "repo_url": "https://github.com/sma-abyar/voltip",
+      "owner_repo": "sma-abyar/voltip",
+      "what_it_does": "Voltip 的桌面分支，使用 TinyASR 在本机 CPU 上转写语音，实时预览并在停顿后将文字输入光标所在位置。",
+      "category": "Desktop Speech-to-Text / Voice Input",
+      "license": "AGPL-3.0-or-later",
+      "fully_open_source": true,
+      "language_stack": "Rust, Tauri, React, TypeScript",
+      "lightweight": false,
+      "extensible": true,
+      "platform_support": [
+        "Win",
+        "Mac",
+        "Linux"
+      ],
+      "last_pushed": "2026-12-28T19:42:49Z",
+      "activity_status": "active",
+      "chinese_support": "部分",
+      "key_features": [
+        "在 CPU 上离线听写，无需独立显卡或 API 密钥",
+        "说话时预览，停顿后插入文字",
+        "支持通过本地文件或链接导入兼容的 TinyASR 模型"
+      ],
+      "fit_score": 4,
+      "lightweight_evidence": "波斯语和英语模型与 Silero VAD 合计下载约 32 MB。完整桌面应用还包含其他引擎，不能把模型大小当作整个应用的大小。",
+      "extensibility_evidence": "可在 Speech models 中导入 .tzf 或 .tzf.gz 模型，支持本地文件和链接。",
+      "fully_open_evidence": "此分支的源代码以 AGPL-3.0-or-later 发布。TinyASR 使用 GPL-3.0-or-later，模型另行下载。",
+      "corrections": "由分支维护者提交，评分待目录维护者复核。中文需要选择相应模型。离线使用时请关闭云端润色与云端回退。",
+      "stars": 0
     }
   ],
   "synthesis": {
@@ -2731,7 +2762,8 @@
           "savbell/whisper-writer",
           "goodroot/hyprwhspr",
           "jacopone/whisper-dictation",
-          "LumenYoung/Whisper-Dictation"
+          "LumenYoung/Whisper-Dictation",
+          "sma-abyar/voltip"
         ]
       },
       {
