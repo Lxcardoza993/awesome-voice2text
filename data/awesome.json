@@ -117,11 +117,6 @@
       "extensibility_evidence": "Supports selectable language packs and optional AI formatting through custom OpenAI-compatible servers.",
       "fully_open_evidence": "Source code is public on GitHub under the Apache-2.0 license."
     },
-
-
-
-
-
     {
       "name": "Handy",
       "repo_url": "https://github.com/cjpais/Handy",
