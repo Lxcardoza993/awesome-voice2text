@@ -141,7 +141,6 @@ Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source.
 | [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) | 9 | GPL-3.0 | Python | 2 | ✅ | ⚠️ | ⚠️ | ◐ |
 | [Mochi](https://github.com/hatif03/mochi) | 2 | Apache-2.0 | Blood, TinyASR | 4 | ✅ | ✅ | ✅ | ✅ |
 
-
 ## Categorized List
 
 ### Cross-Platform Desktop Real-Time Dictation
@@ -169,7 +168,6 @@ Whisper-based desktop dictation apps for Linux, Windows, or cross-platform, with
 - [OmniDictate](https://github.com/gurjar1/OmniDictate) — Windows desktop speech-to-text using faster-whisper with keyboard simulation, VAD, PTT, and punctuation.
 - [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) — Whisper voice dictation for KDE Wayland with background daemon, systemd service, and clipboard paste.
 - [Mochi](https://github.com/hatif03/mochi) — Cross-platform offline push-to-talk dictation written in Blood, using TinyASR language packs of 36 to 48 MB.
-
 
 ### Native macOS Dictation
 
