@@ -88,6 +88,36 @@
   ],
   "projects": [
     {
+      "name": "Mochi",
+      "repo_url": "https://github.com/hatif03/mochi",
+      "owner_repo": "hatif03/mochi",
+      "what_it_does": "Cross-platform offline push-to-talk dictation written in Blood, using TinyASR language packs of 36 to 48 MB.",
+      "category": "Cross-Platform Desktop Real-Time Dictation",
+      "license": "Apache-2.0",
+      "fully_open_source": true,
+      "language_stack": "Blood, TinyASR",
+      "lightweight": true,
+      "extensible": true,
+      "platform_support": [
+        "Windows",
+        "macOS (Apple Silicon)",
+        "Linux (preview)"
+      ],
+      "stars": 2,
+      "last_pushed": "2027-01-01T23:41:40Z",
+      "activity_status": "active",
+      "chinese_support": "yes",
+      "key_features": [
+        "Push-to-talk dictation pasted at the cursor",
+        "On-device speech recognition with TinyASR language packs",
+        "Optional AI formatting with a custom OpenAI-compatible server, off by default"
+      ],
+      "fit_score": 4,
+      "lightweight_evidence": "The app and engine are 6.6 MB on disk; TinyASR language packs are 36 to 48 MB.",
+      "extensibility_evidence": "Supports selectable language packs and optional AI formatting through custom OpenAI-compatible servers.",
+      "fully_open_evidence": "Source code is public on GitHub under the Apache-2.0 license."
+    },
+    {
       "name": "Handy",
       "repo_url": "https://github.com/cjpais/Handy",
       "owner_repo": "cjpais/Handy",
