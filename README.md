@@ -139,6 +139,8 @@ Typeless, Lazytype, and Shandianshuo (闪电说) are powerful but closed-source.
 | [seamless](https://github.com/woheller69/seamless) | 84 | MIT | Java, Kotlin, Android | 2 | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
 | [whisper-dictation](https://github.com/ashwin-pc/whisper-dictation) | 25 | MIT | Python | 2 | ✅ | ⚠️ | ⚠️ | ⚠️ |
 | [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) | 9 | GPL-3.0 | Python | 2 | ✅ | ⚠️ | ⚠️ | ◐ |
+| [Mochi](https://github.com/hatif03/mochi) | 2 | Apache-2.0 | Blood, TinyASR | 4 | ✅ | ✅ | ✅ | ✅ |
+
 
 ## Categorized List
 
@@ -166,6 +168,8 @@ Whisper-based desktop dictation apps for Linux, Windows, or cross-platform, with
 - [whisper_dictation](https://github.com/themanyone/whisper_dictation) — Local AI desktop agent combining voice dictation, LLM chat, image generation, and voice-driven automation.
 - [OmniDictate](https://github.com/gurjar1/OmniDictate) — Windows desktop speech-to-text using faster-whisper with keyboard simulation, VAD, PTT, and punctuation.
 - [Whisper-Dictation](https://github.com/LumenYoung/Whisper-Dictation) — Whisper voice dictation for KDE Wayland with background daemon, systemd service, and clipboard paste.
+- [Mochi](https://github.com/hatif03/mochi) — Cross-platform offline push-to-talk dictation written in Blood, using TinyASR language packs of 36 to 48 MB.
+
 
 ### Native macOS Dictation
 
